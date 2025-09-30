@@ -1,0 +1,181 @@
+body{
+    padding: 0;
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;    
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background: url(../imges/bg.svg) no-repeat;
+    background-size: cover;
+    background-position: center;
+}    
+.login{
+    background: transparent;
+    border-radius: 20px;
+    width: 350px;
+    padding: 30px 10px;
+    border: 1px solid #0f55d0cf;
+    backdrop-filter: blur(5px);
+    
+}
+.login h1{
+    text-align: center;
+    color: white;
+}
+.login .input-box{
+    width: 97%;
+    height: 40px;
+    margin: 30px 0;
+    position: relative;
+}
+img{
+    width: 87px;
+    height: 87px;
+    border-radius: 50%;
+    position: absolute;
+    top: -53px;
+    right: 145px;
+}
+.input-box input{
+    width: 72%;
+    height: 1%;
+    background: transparent;
+    border: none;
+    outline: none;
+    border-bottom: 1px solid black;
+    color: #fff;
+    padding: 20px 45px 20px 20px;    
+}
+.input-box input::placeholder{
+    color: white;
+}
+.input-box i{
+    position: absolute;
+    right: 19px;
+    top: 17px;
+    font-size: 20px;
+    transform: translate(-50%);
+    color: white;
+}
+.login .check{
+    display: flex;
+    justify-content: space-between;
+    font-size: 15px;
+    margin: -15px 0 15px;
+    padding: 15px 3px 14px 0;
+    color: #eee;
+}
+.login .btn{
+    padding: 5px 90px;
+    background-color: #00edff69;
+    color: white;
+    border: none;
+    outline: none;
+    border-radius: 5px;
+    font-size: 21px;
+    font-weight: 600;
+    height: 35px;
+    transition: .4s;
+    width: 330px;
+    margin: 10px auto;
+    display: flex;
+    justify-content: center;
+    align-items: center;   
+}
+.btn:hover{
+    opacity: .87;
+    transform: scale(.99);    
+}
+.check a{
+    text-decoration: none;
+    color: white;
+}
+.check a:hover{
+    text-decoration: underline;
+}
+.login .line-or{
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 25px;
+    position: relative;
+}
+.login .line-or::before{
+    content: "";
+    width: 115px;
+    height: 1px;
+    background-color: white;
+    position: absolute;
+    right: 31px;
+}
+.login .line-or::after{
+    content: "";
+    width: 115px;
+    height: 1px;
+    background-color: white;
+    position: absolute;
+    left: 32px;
+}
+.social-icons a{
+    color: whitesmoke;
+    text-decoration: none;
+    margin: 15px 1px;
+    font-size: 1.3em;   
+}
+.login .social-icons {
+    display: flex;
+    justify-content: space-between;
+}
+.drow-face{
+    background-color: #00edff2e;
+    width: 165px;
+    height: 36px;
+    border-radius: 4px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.drow-face:hover{
+    opacity: .87;   
+}
+.drow-google{
+    background-color: #00edff2e;
+    width: 165px;
+    height: 36px;
+    border-radius: 4px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.drow-google:hover{
+    opacity: .87;    
+}
+.font-face{
+    font-size: 13px;
+    margin-left: 3px;
+    padding: 2px;
+}
+.font-google{
+    font-size: 13px;
+    margin-left: 5px;
+    padding: 4px;
+}
+.login .register{
+    font-size: 15px;
+    text-align: center;
+    margin-top: -5px;
+    color: #eee;
+}
+.register p a {
+    text-decoration: none;
+    color: white;
+    font-weight: 600;
+}
+.register p a:hover{
+    text-decoration: underline;
+}
+
+
+
